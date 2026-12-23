@@ -1,1 +1,1 @@
-{"name":"stimmprobe","version":"r2","git_sha":"91acd6e","features":[]}
+{"name":"stimmprobe","version":"r5","git_sha":"144956e","features":[{"id":"F-028","title":"Stücke hochladen und verwalten","enabled":true}]}

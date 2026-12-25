@@ -1,0 +1,1 @@
+import{t as e}from"./werkstatt-B8s1hT5_.js";var t=/* @__PURE__ */ e(((e,t)=>{t.exports={}}));export default t();

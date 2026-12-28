@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-B0fFmPBj.js";import{M as t,f as n,n as r,p as i,t as a}from"./Uebungsfortschritt-BkKXTYei.js";import{n as o,t as s}from"./uebung-CLKOvbji.js";import{X as c}from"./index-6s37IXkI.js";var l,u,d;e((()=>{t(),i(),r(),s(),l=c(),u=()=>(0,l.jsx)(n,{uebung:o}),d=()=>(0,l.jsx)(a,{uebung:o})}))();export{d as FortschrittDiktat,u as Melodiediktat};

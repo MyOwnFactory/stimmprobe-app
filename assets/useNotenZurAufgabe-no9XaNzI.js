@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-B0fFmPBj.js";import{a as t,i as n,s as r}from"./useEinstellung-Bh-_fwrv.js";var i,a=e((()=>{i=e=>e?.noten===!0}));function o(){return{an:r(s).einstellung,schalte:c}}var s,c,l=e((()=>{t(),a(),s=n({feld:`intervallesingen`,pruefe:i,alsFeld:e=>({noten:e})}),c=e=>s.aendere(e)}));export{l as n,o as r,s as t};

@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-B0fFmPBj.js";import{a as t,i as n,s as r}from"./useEinstellung-C6TXMid0.js";import{a as i,r as a}from"./einstellungen-DjZUAxyH.js";function o(){return{einstellung:r(s).einstellung,aendere:c}}var s,c,l=e((()=>{t(),i(),s=n({feld:`vomblattsingen`,pruefe:a}),c=e=>s.aendere(t=>({...t,...e}))}));export{l as n,o as r,s as t};

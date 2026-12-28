@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-B0fFmPBj.js";var t,n,r=e((()=>{t={abstand:750,zuhoeren:4,mitklopfen:12,davor:200,danach:500,mindestens:8,streuung:40},n={mindestens:20,daneben:50}}));export{n,r,t};

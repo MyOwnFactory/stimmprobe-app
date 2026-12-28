@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-B0fFmPBj.js";import{r as t,t as n}from"./zahlen-B7t37Ymq.js";function r(e){let t=e?.ms;return t===null?`uebersprungen`:typeof t==`number`&&Number.isInteger(t)&&t>=-n.davor&&t<=n.danach?t:`offen`}var i,a,o=e((()=>{t(),i=e=>e?.metronom!==!1,a=e=>({ms:typeof e==`number`?e:null})}));export{a as i,o as n,i as r,r as t};

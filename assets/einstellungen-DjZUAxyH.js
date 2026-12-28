@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-B0fFmPBj.js";function t(e){let{tempo:t,metronom:n}=e??{};return{tempo:i(t)?t:r.tempo,metronom:n!==!1}}var n,r,i,a=e((()=>{n={von:54,bis:96,schritt:6},r={tempo:66,metronom:!0},i=e=>typeof e==`number`&&e>=n.von&&e<=n.bis&&(e-n.von)%n.schritt===0}));export{a,i,r as n,t as r,n as t};

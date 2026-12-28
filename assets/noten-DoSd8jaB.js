@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-B0fFmPBj.js";var t,n=e((()=>{t=e=>e?.noten===!0}));export{t as n,n as t};

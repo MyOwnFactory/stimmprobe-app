@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-B0fFmPBj.js";var t,n,r,i,a=e((()=>{t=5,n=e=>e?.zeitvorgabe!==!1,r=(e,n)=>e!==t||n===!1?null:n&&8,i=e=>e===t}));export{r as i,a as n,n as r,i as t};

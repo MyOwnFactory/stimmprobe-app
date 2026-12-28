@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-B0fFmPBj.js";var t,n=e((()=>{t=e=>{let t=e?.stueck;return typeof t==`string`?t:null}}));export{n,t};
